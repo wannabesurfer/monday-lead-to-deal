@@ -1,0 +1,13 @@
+{
+  "name": "monday-lead-to-deal",
+  "version": "1.0.0",
+  "description": "Automation to create Deals from Leads when status changes to Relevant after meeting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
